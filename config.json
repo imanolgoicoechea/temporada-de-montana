@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "curso": "2026-27",
+  "grupos": ["A", "B", "C", "D"],
+  "alumnosPorGrupo": 25,
+  "trimestres": [["2026-09-14", "2026-12-22"], ["2027-01-08", "2027-03-26"], ["2027-04-06", "2027-06-22"]],
+  "sesion": { "ejercicios": 12, "proporcionRepaso": 0.33 },
+  "racha": { "umbralSesionesSemana": 2, "comodinesPorTrimestre": 1 },
+  "metaTravesia": {
+    "sesionesPorAlumnoSemana": 2,
+    "semanasTrimestre": 12,
+    "hitos": [
+      { "pct": 25, "nombre": "Primer collado", "recompensa": "" },
+      { "pct": 50, "nombre": "El refugio", "recompensa": "" },
+      { "pct": 75, "nombre": "La antecumbre", "recompensa": "" },
+      { "pct": 100, "nombre": "Cumbre de la Peña Ubiña", "recompensa": "" }
+    ]
+  },
+  "objetivoSeleccion": 0.75,
+  "dificultadInicial": { "N1": -1.5, "N2": -0.5, "N3": 0.5, "N4": 1.5 },
+  "rutas": [
+    { "id": 1, "nombre": "Monte Naranco", "saberes": "Sentido numérico", "tipos": [], "activa": false },
+    { "id": 2, "nombre": "Picu Pienzu", "saberes": "Patrones y expresiones algebraicas", "tipos": ["alg"], "activa": true },
+    { "id": 3, "nombre": "Peña Ubiña", "saberes": "Ecuaciones de 1.º y 2.º grado y sistemas", "tipos": ["ec1", "ec2", "sis"], "activa": true },
+    { "id": 4, "nombre": "Lagos de Somiedo", "saberes": "Funciones", "tipos": [], "activa": false },
+    { "id": 5, "nombre": "Gamoniteiro", "saberes": "Funciones lineales y cuadráticas", "tipos": [], "activa": false },
+    { "id": 6, "nombre": "Ruta del Cares", "saberes": "Semejanza, Pitágoras y coordenadas", "tipos": [], "activa": false },
+    { "id": 7, "nombre": "Torre Cerredo", "saberes": "Medida", "tipos": [], "activa": false },
+    { "id": 8, "nombre": "Peña Mea", "saberes": "Movimientos en el plano", "tipos": [], "activa": false },
+    { "id": 9, "nombre": "Picu Urriellu", "saberes": "Estadística", "tipos": [], "activa": false }
+  ],
+  "inicial": {
+    "abiertos": ["ec1:1", "ec1:2", "ec1:3", "alg:1", "alg:2"],
+    "repasoMuestra": { "alg": { "theta": 0.6, "tramo": 1, "dominado": 1 } }
+  },
+  "aperturas": {
+    "UBINA-1": ["ec2:1", "ec2:2"],
+    "UBINA-2": ["ec2:3"],
+    "UBINA-3": ["sis:1", "sis:2", "sis:3"]
+  }
+}
